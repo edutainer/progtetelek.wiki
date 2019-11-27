@@ -1,0 +1,18 @@
+## C# Osztályok, objektumok - bevezető ismeretek és néhány alapfogalom.
+A Java nyelvhez hasonló módon, a c# kód is (lényegében) **osztályokból**, **objektumokból** és **interfészekből** áll. Első lépésben - az egyszerűség kedvéért - a _**kód szerkezetét**_ három alapfogalom felhasználásával fogjuk jellemezni:
+ * **statikus osztályok**
+ * **nem statikus osztályok**
+ * (dinamikus) **objektumok**
+### Nem statikus osztályok és Objektumok
+A _**nem statikus osztályokat**_ joggal említik sokan, a dinamikus **objektumok "tervrajzaiként"** (utóbbiakra a továbbiakban egyszerűen objektum-ként hivatkozunk). _Meghatározzák az általuk leírt objektumtípus **adatváltozóit**, és **műveleteit**._
+  *  Az egy-egy objektum _**változóiban tárolt adatok**_, az adott **objektum állapotát** írják le.
+  *  A **_műveletek_** pedig olyan **programok, amelyek az objektumpéldány adatváltozóinak értékeivel** dolgoznak. Módosítják a változók értékeit (tehát az objektum állapotát) és/vagy az objektum állapotának megfelelő (azt jellemző) értékeket nyújtanak más programelemek számára. A _**műveletek**_ lehetnek un. **metódusok** (method), vagy un. **tulajdonságok** (property). Az utóbbiakkal kapcsolatban megjegyzendő, hogy arra törekszünk, hogy egy-egy property, szeparáltan a lehető legkevesebb adatváltozóval álljanak kapcsolatban. Kicsit leegyszerűsítve: ha lehet, egy változó - egy property.
+
+Nem statikus osztályok elemei önmagukban nem részei a programnak. Csak a felhasználásukkal "életre keltett" objektum példányok kapnak helyet a memóriában, csak ezek részei a programnak. Csak ezen objektum példányok elemeire hivatkozhatunk más programrészekből is. 
+### Konstruktorok és példányosítás
+Minden osztályhoz tartozik egy speciális metódus, az un. _**konstruktor**_, mely az adott osztály alapján létrehozott objektumok **példányosításakor** (objektumpéldány létrehozása) **fut le**. Ennek nincs és **nem is lehet visszaadott értéke**. **Neve megegyezik** a kérdéses **osztály nevével**.
+Egy-egy **objektum példányt** a **new kulcsszó** segítségével hozunk létre, megadva az **konstruktor (osztály) nevét**, és **paramétereit**.
+### Statikus osztályok
+A statikus osztályok példányosítás nélkül is helyet kapnak a memóriában, tehát mint statikus példányok a new operátor használata nélkül is részei a programnak, elemeikre - megfelelő módon - hivatkozhatunk más programrészekből is. 
+### "Hello World!"  
+Minden C# alkalmazás belépési pontja, a "main(...)" metódus, mely egy statikus osztály metódusa. Tehát a legegyszerűbb alkalmazásnak is tartalmaznia kell legalább egy osztályt. 
