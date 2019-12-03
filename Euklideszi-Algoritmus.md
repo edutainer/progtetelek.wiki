@@ -43,11 +43,11 @@ Rekurzióval:
         }
 ```  
 ## Két egész szám legkisebb közös többszöröse (LKKT)
-Mit tartalmaz az LKKT?
+Mely tényezőket tartalmazza az LKKT?
 
 Az _**a**_ saját törzstényezőit * a közös törzstényezőket (LNKO) * _**b**_  saját törzstényezőit.
 
-Mit tartalmaz _**a**_ és _**b**_ szorzata?
+Mely tényezőket tartalmazza _**a**_ és _**b**_ szorzata?
 
 _**a**_ saját törzstényezőit * közös törzstényezőket (LNKO) * _közös törzstényezőket ismét (LNKO)_ * _**b**_  saját törzstényezőit.
 
