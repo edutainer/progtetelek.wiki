@@ -12,6 +12,7 @@ Ha a két szám helyett, a kisebbik és a különbség LNKO-ját tekintjük, kö
             return x;
         }
 ```
+
 ### Még hatékonyabb eljárás
 A fenti eljárás egyes lépéseiben, a két szám különbsége helyett, használjuk fel az a%b maradékot! Nyilvánvaló, hogy ez nem más, mint b többszöri kivonása a-ból (itt is feltételeztük, hogy a>b). Tehát az LNKO itt is változatlan az egyes lépések között, de "nagyobb lépésekben haladunk". Tehát, "többnyire" kevesebb, de biztosan nem több lépésben jutunk el a 0 maradékig, ami azt jelenti, hogy a legutóbbi osztó az LNKO.
 ```
@@ -30,17 +31,31 @@ A fenti eljárás egyes lépéseiben, a két szám különbsége helyett, haszn�
 ```
 Rekurzióval:
 ```
-int lnko_r(int a, int b)
-{
-     if (a == 0)
-        return b;
-     if (b == 0)
-        return a;
-     if (a > b)
-        return lnko_r(a % b, b);
-     else
-        return lnko_r(a, b % a);
-}
+        int lnko_r(int a, int b){
+            if (a == 0)
+                return b;
+            if (b == 0)
+                return a;
+            if (a > b)
+                return lnko_r(a % b, b);
+            else
+                return lnko_r(a, b % a);
+        }
 ```  
-## Két egész szám legkisebb közös többszöröse
+## Két egész szám legkisebb közös többszöröse (LKKT)
+Mit tartalmaz az LKKT?
+
+Az _**a**_ saját törzstényezőit * a közös törzstényezőket (LNKO) * _**b**_  saját törzstényezőit.
+
+Mit tartalmaz _**a**_ és _**b**_ szorzata?
+
+_**a**_ saját törzstényezőit * közös törzstényezőket (LNKO) * _közös törzstényezőket ismét (LNKO)_ * _**b**_  saját törzstényezőit.
+
+Tehát, LKKT = Szorzat / LNKO.
+```
+        int lkkt(int a, int b)
+                    return a*b / lnko;
+        }
+
+```
 
