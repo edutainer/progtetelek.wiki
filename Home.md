@@ -16,3 +16,5 @@ Egy-egy **objektum példányt** a **new kulcsszó** segítségével hozunk létr
 A statikus osztályok példányosítás nélkül is helyet kapnak a memóriában, tehát mint statikus példányok a new operátor használata nélkül is részei a programnak, elemeikre - megfelelő módon - hivatkozhatunk más programrészekből is. 
 ### "Hello World!"  
 Minden C# alkalmazás belépési pontja, a "main(...)" metódus, mely egy statikus osztály metódusa. Tehát a legegyszerűbb alkalmazásnak is tartalmaznia kell legalább egy osztályt. 
+
+[Öröklés](https://github.com/edutainer/progtetelek/wiki/Öröklés-(Inheritance)).
