@@ -42,7 +42,7 @@ Rekurzióval:
                 return lnko_r(a, b % a);
         }
 ```  
-## Két egész szám legkisebb közös többszöröse (LKKT)
+## Két egész szám legkisebb közös többszöröse (LKKT - LCM)
 Mely tényezőket tartalmazza az LKKT?
 
 Az _**a**_ saját törzstényezőit * a közös törzstényezőket (LNKO) * _**b**_  saját törzstényezőit.
