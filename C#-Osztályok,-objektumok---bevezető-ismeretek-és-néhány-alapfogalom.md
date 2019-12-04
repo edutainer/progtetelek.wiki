@@ -13,10 +13,37 @@ Nem statikus osztályok elemei önmagukban nem részei a programnak. Csak a felh
 Minden osztályhoz tartozik egy speciális metódus, az un. _**konstruktor**_, mely az adott osztály alapján létrehozott objektumok **példányosításakor** (objektumpéldány létrehozása) **fut le**. Ennek nincs és **nem is lehet visszaadott értéke**. **Neve megegyezik** a kérdéses **osztály nevével**.
 Egy-egy **objektum példányt** a **new kulcsszó** segítségével hozunk létre, megadva az **konstruktor (osztály) nevét**, és **paramétereit**.
 [Konstruktor (Code)](https://github.com/edutainer/progtetelek/blob/master/conseq/Sequence.cs)
+
+Példányosítsuk a Kutya nevű osztályt, majd hívjuk meg az "ugat" metódusát!
+```
+     Kutya morzsi = new Kutya();
+     morzsi.ugat();
+```
+
 ### Statikus osztályok
 A statikus osztályok példányosítás nélkül is helyet kapnak a memóriában, tehát mint statikus példányok a new operátor használata nélkül is részei a programnak, elemeikre - megfelelő módon - hivatkozhatunk más programrészekből is. 
 ### "Hello World!"  
 Minden C# alkalmazás belépési pontja, a "main(...)" metódus, mely egy statikus osztály metódusa. Tehát a legegyszerűbb alkalmazásnak is tartalmaznia kell legalább egy osztályt. 
 [Statikus metódus / Belépési pont](https://github.com/edutainer/progtetelek/blob/master/conseq/Program.cs)
+
+### Láthatóság
+Egy osztály valamely elemére az osztályon kívülről csak akkor hivatkozhatuk, ha public kulcszót használunk a definíciója előtt. Pl. a fenti mintában a 
+```
+     morzsi.ugat();
+```
+metódus hívása csak akkor lehetséges, ha az ugat metódus publikus. Pl:
+```
+  class Kutya{
+     ...
+     public void ugat(){
+         …
+     }
+     …
+  }
+```
+ 
+[Egy szemléltető példa](http://alea.uw.hu/prog_tetel/oop/felkeszul/OOP_bevez.txt)
+
+[Kicsit összetettebb példa, magyarázat nélkül](http://alea.uw.hu/prog_tetel/oop/felkeszul/all_in_1.cs)
 
 [Öröklés](https://github.com/edutainer/progtetelek/wiki/Öröklés-(Inheritance)).
