@@ -7,6 +7,7 @@ Mielőtt tanulmányoznánk az öröklést illusztráló alábbi példát, meg ke
 
 [Kód példa a fiddle-ön:](https://dotnetfiddle.net/QguKIY)
 Beágyazás html-be: <iframe width="100%" height="475" src="https://dotnetfiddle.net/Widget/QguKIY" frameborder="0"></iframe>
+
 Folyt. köv. … 
 
 
