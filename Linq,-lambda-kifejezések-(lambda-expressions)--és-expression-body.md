@@ -31,3 +31,6 @@ A - továbbiakban szintén felhasznált - következő példában látjuk, hogy a
 [Futtatható kód a FIDDLE-n](https://dotnetfiddle.net/GqjVlv)
 
 Ld. [Expression body definition](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-operator#expression-body-definition)
+
+[Régi szakköri mintapélda](http://alea.uw.hu/szakkor/2012_12_14.html)
+
