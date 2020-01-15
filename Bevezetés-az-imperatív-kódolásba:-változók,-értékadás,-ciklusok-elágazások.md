@@ -7,4 +7,7 @@
 * [Sor](http://alea.uw.hu//prog_tetel/simplecs/sor.cs.html)
 * [FileKezelés, ill. a struct mint összetett adatszerkezet, prím tesztelés.](http://alea.uw.hu//prog_tetel/simplecs/FileKezelees_struct_prim.cs.html)
 
+[OOP_bevez.txt](http://alea.uw.hu/prog_tetel/oop/felkeszul/OOP_bevez.txt)
+
+
 [CPP Progtételek](http://alea.uw.hu/prog_tetel/mitkeresek020200.html)
