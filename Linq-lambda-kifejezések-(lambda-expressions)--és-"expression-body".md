@@ -1,0 +1,33 @@
+**Először is, ajánlott figyelmesen elolvasni (az alapos megértésre törekedve) az alább linkelt cikkeket:**
+
+[ NET-es programozási technológiák - **LINQ**](https://www.tankonyvtar.hu/hu/tartalom/tamop412A/2011-0038_23_biro_kovasznai_hu/ch15.html)
+* [Lambda kifejezések](https://www.tankonyvtar.hu/hu/tartalom/tamop412A/2011-0038_23_biro_kovasznai_hu/ch15.html#id519070)
+
+[LINQ lekérdezések - Prognyelvek portál - ELTE](http://nyelvek.inf.elte.hu/leirasok/Csharp/index.php?chapter=25)
+
+Az alábbi példában, a 
+```
+r => rnd.Next()
+```
+reguláris kifejezést fogjuk használni, mely az "_**r**_" paraméternek (vagyis a kifejezés bal oldalának) minden értékéhez, egy új véletlen számot rendel.
+
+Egy _**linq**_ példa, melyet később fel fogunk használni:
+> "[ ... _egyszerű (csak „return …;”) jobb oldal esetén nem kötelező sem a return-t, sem a kapcsos zárójeleket szerepeltetni_](https://www.tankonyvtar.hu/hu/tartalom/tamop412A/2011-0038_23_biro_kovasznai_hu/ch15.html#id519070)"
+
+```
+Enumerable.Range(-50, 100).//Hozzunk létre egy [-50, 50), azaz -50-től +49 -ig terjedő számtartományt!
+OrderBy(r => rnd.Next()).//Rakjuk véletlen sorrendbe!
+Take(30); //Vegyük az első 30 db elemet
+```
+A fenti linq kifejezés visszaad egy 30 elemű - ismétlődést nem tartalmazó (!) - számsorozatot, melynek elemei a -50 -től +49 -ig terjedő számtartományból kerülnek ki.
+
+**Expression body**
+
+A továbbiakban szintén felhasznált - következő példában látjuk, hogy a függvény definíció paramétere, szintén szolgálhat a lambda kifejezés "bal oldalaként" ("bemeneti paramétereként"):
+```
+ int osszegKepzes(int d) =>
+		(from int v in new []{ 3, 4, 5, 44, 55} where v % d == 0 select v).Sum();
+```
+[Futtatható kód a FIDDLE-n](https://dotnetfiddle.net/GqjVlv)
+
+Ld. [Expression body definition](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-operator#expression-body-definition)
