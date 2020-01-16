@@ -37,19 +37,26 @@ metódus hívása csak akkor lehetséges, ha az ugat metódus publikus. Pl:
      ...
      public void ugat(){
          ...
-         Console.Write("Vau, vau!");
+         Console.Write("Vau-vau!");
      }
      …
   }
 ```
- 
+### Overloading
+
+[Futtatható kód a fiddle-n. Property és overloading használata ](https://dotnetfiddle.net/XZi3BG)
+
+Felhasználás
+```
+englishBarking = "Woof-woof!";
+```
 [Egy szemléltető példa (ez még **c++** volt)](http://alea.uw.hu/prog_tetel/oop/felkeszul/OOP_bevez.txt). Megj: itt a property fogalmát nagyon-nagyon "leegyszerűsítettem"! :)
 
-[Kicsit összetettebb példa, magyarázat nélkül](http://alea.uw.hu/prog_tetel/oop/felkeszul/all_in_1.cs)
-* [Egyszerű mintafeladat](http://alea.uw.hu/prog_tetel/oop/felkeszul/szinhaz.txt)
+[Viszonylag egyszerű mintafeladat (HF)](http://alea.uw.hu/prog_tetel/oop/felkeszul/szinhaz.txt)
+* [Megoldás helyett, a fenti színház feladathoz kapcsolódó példakód, magyarázat nélkül](http://alea.uw.hu/prog_tetel/oop/felkeszul/all_in_1.cs)
 * [Adatkezelés](http://alea.uw.hu/prog_tetel/oop/felkeszul/feltolt38_cs.html)
 
-[override String ToString()](http://alea.uw.hu/szakkor/2013_02_01.cs.html)
+[Minta az override, ill. a ToString() használatára](http://alea.uw.hu/szakkor/2013_02_01.cs.html)
 
 ***
 
