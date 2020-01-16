@@ -9,6 +9,8 @@ A _**nem statikus osztályokat**_ gyakran említik, a dinamikus **objektumok "te
   *  A **_műveleteket_** pedig olyan **alprogramok valósítják meg, amelyek az objektumpéldány adatváltozóinak értékeivel** dolgoznak. Módosítják a változók értékeit (tehát az objektum állapotát) és/vagy az objektum állapotának megfelelő (azt jellemző) értékeket nyújtanak más programelemek számára. A _**műveletek**_ lehetnek un. **metódusok** (method), vagy un. **tulajdonságok** (property). A 
 property-k szerepe az, hogy segítségükkel, kívülről lekérdezhessük, ill. módosíthassuk az objektum állapotát meghatározó adattagokat. Így, egyrészt, lehetőség nyílik "szabályozni" az objektumok közötti kapcsolatokat, másrészt, ha módosítani kell az osztály adatreprezentációját, akkor elég annak belső műveleteit módosítanunk. (Nem kell esetleg több 100000 vagy még több sort átvizsgálnunk.)  A property-kel kapcsolatban megjegyzendő, hogy arra törekszünk, hogy egy-egy property, szeparáltan a lehető legkevesebb adatváltozóval álljon kapcsolatban. Kicsit leegyszerűsítve: ha lehet, egy változó - egy property. (A következő probléma, egyszerű példa olyan esetre, amikor az utóbbi nem lehetséges. Egy pont helyzetének leírására szeretnénk két féle módot is lehetővé tenni: Descartes-, ill. polárkoordináták. Vagyis lehetőséget szeretnénk biztosítani arra, hogy a külső programelemek tetszőlegesen használhassák bármelyiket, a fenti két lehetőség közül, amikor akár ki akarják olvasni-, akár módosítani szeretnék a kérdéses osztályú (pl. pontszerű testet leíró) objektumok helyzetét. Ha pl. a Descartes koordinátákat tárolom közvetlenül, akkor a szög(ek)-, ill. a távolságkoordináta számításához és módosításához is, minden koordinátát tároló változóra szükségem van. És "fordítva" is u.a. )
 
+[Futtatható mintakód a fiddle-n. Property és Dictionary használatára ](https://dotnetfiddle.net/R5RUQG)
+
 Nem statikus osztályok elemei önmagukban nem részei a programnak. Csak a felhasználásukkal "életre keltett" objektum példányok kapnak helyet a memóriában, csak ezek használhatók fel a program állapotának kezelése során. Csak ezen objektum példányok elemeire hivatkozhatunk más programrészekből is. (Kivétel: a new operátor.)
 ### Konstruktorok és példányosítás
 Minden osztályhoz tartozik egy speciális metódus, az un. _**konstruktor**_, mely az adott osztály alapján létrehozott objektumok **példányosításakor** (objektumpéldány létrehozása) **fut le**. Ennek nincs és **nem is lehet visszaadott értéke**. **Neve megegyezik** a kérdéses **osztály nevével**.
@@ -44,12 +46,9 @@ metódus hívása csak akkor lehetséges, ha az ugat metódus publikus. Pl:
 ```
 ### Overloading
 
-[Futtatható kód a fiddle-n. Property és overloading használata ](https://dotnetfiddle.net/XZi3BG)
+[Futtatható mintakód a fiddle-n. Property és overloading használatára ](https://dotnetfiddle.net/XZi3BG)
 
-Felhasználás
-```
-englishBarking = "Woof-woof!";
-```
+***
 [Egy szemléltető példa (ez még **c++** volt)](http://alea.uw.hu/prog_tetel/oop/felkeszul/OOP_bevez.txt). Megj: itt a property fogalmát nagyon-nagyon "leegyszerűsítettem"! :)
 
 [Viszonylag egyszerű mintafeladat (HF)](http://alea.uw.hu/prog_tetel/oop/felkeszul/szinhaz.txt)
