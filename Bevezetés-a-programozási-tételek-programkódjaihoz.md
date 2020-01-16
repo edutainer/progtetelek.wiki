@@ -22,3 +22,4 @@ Illés Z. [Programozás C# nyelven](http://compalg.inf.elte.hu/~tony/Informatika
 * [javasolt_reszek](http://alea.uw.hu/prog_tetel/oop/felkeszul/Ajanlott_irodalom_javasolt_reszei.html)
 
 [csharp-ekf.pdf](http://csharptk.ektf.hu/download/csharp-ekf.pdf)
+
