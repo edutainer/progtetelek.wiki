@@ -43,7 +43,7 @@ metódus hívása csak akkor lehetséges, ha az ugat metódus publikus. Pl:
   }
 ```
  
-[Egy szemléltető példa (ez még **c++** volt)](http://alea.uw.hu/prog_tetel/oop/felkeszul/OOP_bevez.txt)
+[Egy szemléltető példa (ez még **c++** volt)](http://alea.uw.hu/prog_tetel/oop/felkeszul/OOP_bevez.txt). Megj: itt a property fogalmát nagyon-nagyon "leegyszerűsítettem"! :)
 
 [Kicsit összetettebb példa, magyarázat nélkül](http://alea.uw.hu/prog_tetel/oop/felkeszul/all_in_1.cs)
 * [Egyszerű mintafeladat](http://alea.uw.hu/prog_tetel/oop/felkeszul/szinhaz.txt)
