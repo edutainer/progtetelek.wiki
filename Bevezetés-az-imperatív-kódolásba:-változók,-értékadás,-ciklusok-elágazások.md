@@ -10,4 +10,4 @@
 [OOP_bevez.txt](http://alea.uw.hu/prog_tetel/oop/felkeszul/OOP_bevez.txt)
 
 
-[**Régi Pascal és C++ Progtételek](http://alea.uw.hu/prog_tetel/mitkeresek020200.html)
+[Régi Pascal és C++ Progtételek](http://alea.uw.hu/prog_tetel/mitkeresek020200.html)
