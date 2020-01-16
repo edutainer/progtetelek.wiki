@@ -56,8 +56,6 @@ Minden C# alkalmazás belépési pontja, a "main(...)" metódus, mely egy statik
 * [Megoldás helyett, a fenti színház feladathoz kapcsolódó példakód, magyarázat nélkül](http://alea.uw.hu/prog_tetel/oop/felkeszul/all_in_1.cs)
 * [Adatkezelés](http://alea.uw.hu/prog_tetel/oop/felkeszul/feltolt38_cs.html)
 
-[Minta az override, ill. a ToString() használatára](http://alea.uw.hu/szakkor/2013_02_01.cs.html)
-
 ***
 
 [**Öröklés**](https://github.com/edutainer/progtetelek/wiki/Öröklés-(Inheritance)).
