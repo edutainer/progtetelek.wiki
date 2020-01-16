@@ -6,7 +6,7 @@ A Java nyelvhez hasonló módon, a c# kód is (lényegében) **osztályokból**,
 ### Nem statikus osztályok és Objektumok
 A _**nem statikus osztályokat**_ gyakran említik, a dinamikus **objektumok "tervrajzaiként"** (utóbbiakra a továbbiakban egyszerűen objektum-ként hivatkozunk). _Meghatározzák az általuk leírt objektumtípus **adatváltozóit**, és **műveleteit**._
   *  Az egy-egy objektum _**változóiban tárolt adatok**_, az adott **objektum állapotát** írják le.
-  *  A **_műveletek_** pedig olyan **programok, amelyek az objektumpéldány adatváltozóinak értékeivel** dolgoznak. Módosítják a változók értékeit (tehát az objektum állapotát) és/vagy az objektum állapotának megfelelő (azt jellemző) értékeket nyújtanak más programelemek számára. A _**műveletek**_ lehetnek un. **metódusok** (method), vagy un. **tulajdonságok** (property). Az utóbbiakkal kapcsolatban megjegyzendő, hogy arra törekszünk, hogy egy-egy property, szeparáltan a lehető legkevesebb adatváltozóval álljon kapcsolatban. Kicsit leegyszerűsítve: ha lehet, egy változó - egy property. (A következő probléma, egyszerű példa olyan esetre, amikor az utóbbi nem lehetséges. Egy pont helyzetének leírására szeretnénk két féle módot is lehetővé tenni: Descartes-, ill. polárkoordináták. Vagyis lehetőséget szeretnénk biztosítani arra, hogy a külső programelemek tetszőlegesen használhassák bármelyiket, a fenti két lehetőség közül, amikor akár ki akarják olvasni-, akár módosítani szeretnék a kérdéses osztályú (pl. pontszerű testet leíró) objektumok helyzetét. Ha pl. a Descartes koordinátákat tárolom közvetlenül, akkor a szög(ek)-, ill. a távolságkoordináta számításához és módosításához is, minden koordinátát tároló változóra szükségem van. És "fordítva" is u.a. )
+  *  A **_műveleteket_** pedig olyan **alprogramok valósítják meg, amelyek az objektumpéldány adatváltozóinak értékeivel** dolgoznak. Módosítják a változók értékeit (tehát az objektum állapotát) és/vagy az objektum állapotának megfelelő (azt jellemző) értékeket nyújtanak más programelemek számára. A _**műveletek**_ lehetnek un. **metódusok** (method), vagy un. **tulajdonságok** (property). Az utóbbiakkal kapcsolatban megjegyzendő, hogy arra törekszünk, hogy egy-egy property, szeparáltan a lehető legkevesebb adatváltozóval álljon kapcsolatban. Kicsit leegyszerűsítve: ha lehet, egy változó - egy property. (A következő probléma, egyszerű példa olyan esetre, amikor az utóbbi nem lehetséges. Egy pont helyzetének leírására szeretnénk két féle módot is lehetővé tenni: Descartes-, ill. polárkoordináták. Vagyis lehetőséget szeretnénk biztosítani arra, hogy a külső programelemek tetszőlegesen használhassák bármelyiket, a fenti két lehetőség közül, amikor akár ki akarják olvasni-, akár módosítani szeretnék a kérdéses osztályú (pl. pontszerű testet leíró) objektumok helyzetét. Ha pl. a Descartes koordinátákat tárolom közvetlenül, akkor a szög(ek)-, ill. a távolságkoordináta számításához és módosításához is, minden koordinátát tároló változóra szükségem van. És "fordítva" is u.a. )
 
 Nem statikus osztályok elemei önmagukban nem részei a programnak. Csak a felhasználásukkal "életre keltett" objektum példányok kapnak helyet a memóriában, csak ezek használhatók fel a program állapotának kezelése során. Csak ezen objektum példányok elemeire hivatkozhatunk más programrészekből is. 
 ### Konstruktorok és példányosítás
@@ -21,7 +21,7 @@ Példányosítsuk a Kutya nevű osztályt, majd hívjuk meg az "ugat" metódusá
 ```
 
 ### Statikus osztályok
-A statikus osztályok példányosítás nélkül is helyet kapnak a memóriában, tehát mint statikus példányok a new operátor használata nélkül is részei a programnak, elemeikre - megfelelő módon - hivatkozhatunk más programrészekből is. 
+A statikus osztályok példányosítás nélkül is helyet kapnak a memóriában, tehát mint statikus példányok a new operátor használata nélkül is részei a programnak, elemeikre - megfelelő módon - hivatkozhatunk más programrészekből is. Ilyen értelemben, objektumként is hivatkozhatunk rájuk.
 ### "Hello World!"  
 Minden C# alkalmazás belépési pontja, a "main(...)" metódus, mely egy statikus osztály metódusa. Tehát a legegyszerűbb alkalmazásnak is tartalmaznia kell legalább egy osztályt. 
 [Statikus metódus / Belépési pont](https://github.com/edutainer/progtetelek/blob/master/conseq/Program.cs)
@@ -48,6 +48,9 @@ metódus hívása csak akkor lehetséges, ha az ugat metódus publikus. Pl:
 * [Egyszerű nintafeladat](http://alea.uw.hu/prog_tetel/oop/felkeszul/szinhaz.txt)
 * [Adatkezelés](http://alea.uw.hu/prog_tetel/oop/felkeszul/feltolt38_cs.html)
 
+[override String ToString()](http://alea.uw.hu/szakkor/2013_02_01.cs.html)
+
 ***
 
 [**Öröklés**](https://github.com/edutainer/progtetelek/wiki/Öröklés-(Inheritance)).
+
