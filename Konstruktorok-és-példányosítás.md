@@ -21,11 +21,11 @@ class Hazikedvenc{
 ```
 Példányosítsuk, majd hívjuk meg az "inc" metódusát, 2-es paraméter értékkel! Így kettővel növelve az oltások számát. Egy c# nyelven készült példa:
 ```
-     Hazikedvenc frakk = new Hazikedvenc();
-     frakk.inc(2);
+     Hazikedvenc frakk = new Hazikedvenc(); // új Hazikedvenc példány
+     frakk.inc(2); // 2-vel növeli az oltasokSzama változó (adattag) értékét 
 ```
 Vagy,
 ```
-     Hazikedvenc lukrecia = new Hazikedvenc();
-     frakk.inc(3); // 3-mal növeli az oltasokSzama változó (adattag) értékét 
+     Hazikedvenc lukrecia = new Hazikedvenc(); // új Hazikedvenc példány
+     lukrecia.inc(3); // 3-mal növeli az oltasokSzama változó (adattag) értékét 
 ```
