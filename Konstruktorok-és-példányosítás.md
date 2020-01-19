@@ -3,7 +3,7 @@ Minden osztályhoz tartozik egy speciális metódus, az un. _**konstruktor**_, m
 #### A konstruktor szerepe
 Beállítja az osztály kezdeti állapotát (Inicializálja). Mivel az állapotot az objektumváltozók (más néven adattagok) értékei határozzák meg, ezért lényegében ezek beállításáról van szó. Az alábbi példában, egyetlen osztályváltozó szerepel, ez az int típusú "oltasokSzama".
 #### A konstruktor Formája
-  Ennek nincs és **nem is lehet visszaadott értéke**. **Neve megegyezik** a kérdéses **osztály nevével**. Legalábbis ha például, a c# nyelvről beszélünk.
+  Ennek nincs és **nem is lehet visszaadott értéke**. **Neve megegyezik** a kérdéses **osztály nevével**. Legalábbis, ha például, a c# nyelvről beszélünk.
 #### Példányosítás
 Egy-egy **objektum példányt** a **new kulcsszó** segítségével hozunk létre, megadva az **konstruktor nevét**, (vagyis c#-ban, az osztály nevét)  és **paramétereit**.
 Készítsünk egy "Hazikedvenc" nevű osztályt:
