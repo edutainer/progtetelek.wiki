@@ -26,10 +26,10 @@ metódus hívása csak akkor lehetséges, ha az "inc" metódus publikus. Az eml�
 [**Öröklés**](https://github.com/edutainer/progtetelek/wiki/Öröklés-(Inheritance)).
 
 #### Példa a property-k használatára
-[A Kutya osztály egy kissé realisztikusabb és futtatható változatának mintakódja a fiddle-n. Példa a property-k és Dictionary használatára ](https://dotnetfiddle.net/R5RUQG)
+[A ("Kutya" helyett) "Dog" osztály egy kissé realisztikusabb és futtatható változatának mintakódja a fiddle-n. Példa a property-k és Dictionary használatára ](https://dotnetfiddle.net/R5RUQG)
 #### Overloading
 
-[A Kutya osztály következő futtatható változatának, mintakódja a fiddle-n. Példa a property-k és overloading használatára ](https://dotnetfiddle.net/XZi3BG)
+[A "Dog" osztály következő futtatható változatának, mintakódja a fiddle-n. Példa a property-k és overloading használatára ](https://dotnetfiddle.net/XZi3BG)
 
 Az ebben a github repóban használt sequence osztályban 3 különböző szignatúrájú konstruktor készült.
 [Az osztály kódja ide kattinva elérhető.](https://github.com/edutainer/progtetelek/blob/master/conseq/Sequence.cs)
