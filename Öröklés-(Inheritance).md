@@ -1,24 +1,33 @@
 ## Öröklés (Inheritance)
 Szükséges előismeretek: [C# Osztályok és Objektumok - Bevezető és Alapfogalmak.](https://github.com/edutainer/progtetelek/wiki/C%23-Osztályok,-objektumok---bevezető-ismeretek-és-néhány-alapfogalom)
 
-Ha egy alaposztályt **_többféle módon is szeretnénk bővíteni_**, adat- és program tagokkal (field, property, method), akkor egy ilyen "bővítést" úgy valósítunk meg, hogy egy **_az adott bővítésnek megfelelő_**, **_külön leszármazott osztályt hozunk létre_**. A leszármazott osztály, c**sak az új osztálytagokat tartalmazza explicit módon**, de valójában **az alaposztály tagjait is használhatjuk** a leszármazott osztályon keresztül. Ezzel lehetővé válik **a programkód _hierarchikus szervezése_**, és ezáltal **_áttekinthetőségének_ növelése**, ill. az egymástól **_független kódrészek/adatok_ külön kezelése**, a programrészek **_közös funkcióinak_ közös programelemek** segítségével történő megvalósítása mellett.
-#### Egészítsük ki a "[Konstruktorok és példányosítás](https://github.com/edutainer/progtetelek/wiki/Konstruktorok-%C3%A9s-p%C3%A9ld%C3%A1nyos%C3%ADt%C3%A1s)" szócikkben szereplő progaramot úgy, hogy kiterjesztjük az ott bemutatott  osztályt egy "Kutya" nevű osztállyá:
+Ha egy alaposztályt akár többféle módon is **_szeretnénk bővíteni_**, **új adat-, ill. program tagokkal** (field, property, method), akkor egy ilyen "bővítést" úgy valósítunk meg, hogy egy **_az adott bővítésnek megfelelő_**, **_külön leszármazott osztályt hozunk létre_**. A leszármazott osztály, **csak az új osztálytagokat tartalmazza explicit módon**, de valójában **az alaposztály tagjait is használhatjuk** a leszármazott osztályon keresztül. Ezzel lehetővé válik **a programkód _hierarchikus szervezése_**, és ezáltal **_áttekinthetőségének_ növelése**, ill. az egymástól **_független kódrészek/adatok_ külön kezelése**, a programrészek **_közös funkcióinak_ közös programelemek** segítségével történő megvalósítása mellett.
+#### Egészítsük ki a "[Konstruktorok és példányosítás](https://github.com/edutainer/progtetelek/wiki/Konstruktorok-%C3%A9s-p%C3%A9ld%C3%A1nyos%C3%ADt%C3%A1s)" szócikkben szereplő progaramot úgy, hogy kiterjesztjük az ott bemutatott  Hazikedvenc osztályt (mint "ősosztályt") egy "Kutya" nevű ("leszármazott") osztállyá:
 ```
-  class Kutya extends hazikedvenc{
-     public void ugat(){
-         Console.Writeline("vau-vau");
-     }
-  }
+ class Kutya : Hazikedvenc{ //A leszármazott osztály
+   public void ugat(){ // Új metódus
+    Console.WriteLine("vau-vau");
+   }
+   public void show(){ // Új metódus
+    Console.WriteLine($"{this.oltasokSzama} alkalommal oltották.");
+   }	
+ }
 ```
-A Kutya osztály (a "leszármazott osztály") örökli a Hazikedvenc osztály osztályváltozóit (ebben a példában csak egyet), valamint a metódusait, de kiegészül egy ugat nevű metódussal. Így a Kutya osztályú (típusú) objektumok már használhatjuk az ugat() metódust is. Kívülről is, hiszen publikus.
+A Kutya nevű osztály (a "leszármazott osztály") örökli a "Hazikedvenc" nevű osztály osztályszintű változóit (ebben a példában csak egyet), valamint a metódusait, de kiegészül egy "ugat" nevű metódussal. Így a Kutya osztályú (típusú) objektumokra már használhatjuk az ugat() metódust is. Kívülről is, hiszen publikus.
 ```
-Kutya frakk = new Kutya();
-frakk.ugat();  // "vau-vau"
-frakk.inc(1);  // eggyel nő a "frakk" nevű objektum "oltasokSzama" adattagjának értéke.
+ Kutya frakk = new Kutya(); //A leszármazott osztály új példánya
+ frakk.ugat();  // Kiírja, hogy "vau-vau"
+ frakk.inc(1);  // Eggyel nő az értéke, a "frakk" nevű változó által tartalmazott objektum "oltasokSzama" adattagjának.
+ frakk.show();  // Kiírja, hogy hány alkalommal kapott oltást ("oltasokSzama" adattag értéke).
 ```
-Mielőtt tanulmányoznánk az öröklést illusztráló alábbi példát, meg kell ismerkednünk a [linq-val, ill. a lambda kifejezésekkel](https://github.com/edutainer/progtetelek/wiki/Linq,-lambda-kifejez%C3%A9sek-(lambda-expressions)--%C3%A9s-%22expression-body%22)!
+[A fenti példa futtatható kódja a fiddle oldalán](https://dotnetfiddle.net/v9U5HJ)
+***
+Mielőtt tanulmányoznánk az öröklést illusztráló alábbi példát, meg kell ismerkednünk a [linq-val, ill. a lambda kifejezésekkel](https://github.com/edutainer/progtetelek/wiki/Linq,-lambda-kifejez%C3%A9sek-(lambda-expressions)--%C3%A9s-expression-body)!
+#### Mintafeladat
 
-[Kód példa a fiddle-ön:](https://dotnetfiddle.net/QguKIY)
+#### Egy lehetséges megoldás, 
+(Linq, lambda-expressions és expression-body felhasználásával):
+[Kód példa a fiddle-ön:](https://dotnetfiddle.net/Axan8Z)
 
 
 
