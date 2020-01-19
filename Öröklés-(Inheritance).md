@@ -19,7 +19,7 @@ frakk.inc(1);  // eggyel nő a "frakk" nevű objektum "oltasokSzama" adattagján
 Mielőtt tanulmányoznánk az öröklést illusztráló alábbi példát, meg kell ismerkednünk a [linq-val, ill. a lambda kifejezésekkel](https://github.com/edutainer/progtetelek/wiki/Linq,-lambda-kifejez%C3%A9sek-(lambda-expressions)--%C3%A9s-%22expression-body%22)!
 
 [Kód példa a fiddle-ön:](https://dotnetfiddle.net/QguKIY)
-Beágyazás html-be: <iframe width="100%" height="475" src="https://dotnetfiddle.net/Widget/QguKIY" frameborder="0"></iframe>
+
 
 Folyt. köv. … 
 
