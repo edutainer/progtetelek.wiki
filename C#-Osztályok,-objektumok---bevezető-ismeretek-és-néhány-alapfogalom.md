@@ -10,19 +10,13 @@ A _**nem statikus osztályokat**_ gyakran említik, a dinamikus **objektumok "te
 A property-k szerepe az, hogy segítségükkel, kívülről lekérdezhessük, ill. módosíthassuk az objektum állapotát meghatározó adattagokat. Így, egyrészt, lehetőség nyílik "szabályozni" az objektumok közötti kapcsolatokat, másrészt, ha módosítani kell az osztály adatreprezentációját, akkor elég annak belső műveleteit módosítanunk. (Nem kell esetleg több 100000 vagy még több sort átvizsgálnunk.)  A property-kel kapcsolatban megjegyzendő, hogy arra törekszünk, hogy egy-egy property, szeparáltan a lehető legkevesebb adatváltozóval álljon kapcsolatban. Kicsit leegyszerűsítve: ha lehet, egy változó - egy property. (A következő probléma, egyszerű példa olyan esetre, amikor az utóbbi nem lehetséges. Egy pont helyzetének leírására szeretnénk két féle módot is lehetővé tenni: Descartes-, ill. polárkoordináták. Vagyis lehetőséget szeretnénk biztosítani arra, hogy a külső programelemek tetszőlegesen használhassák bármelyiket, a fenti két lehetőség közül, amikor akár ki akarják olvasni-, akár módosítani szeretnék a kérdéses osztályú (pl. pontszerű testet leíró) objektumok helyzetét. Ha pl. a Descartes koordinátákat tárolom közvetlenül, akkor a szög(ek)-, ill. a távolságkoordináta számításához és módosításához is, minden koordinátát tároló változóra szükségem van. És "fordítva" is u.a. )
 
 Nem statikus osztályok elemei önmagukban nem részei a programnak. Csak a felhasználásukkal "életre keltett" objektum példányok kapnak helyet a memóriában, csak ezek használhatók fel a program állapotának kezelése során. Csak ezen objektum példányok elemeire hivatkozhatunk más programrészekből is. (Kivétel: a new operátor.)
-### Konstruktorok és példányosítás
-Minden osztályhoz tartozik egy speciális metódus, az un. _**konstruktor**_, mely az adott osztály alapján létrehozott objektumok **példányosításakor** (objektumpéldány létrehozása) **fut le**. Ennek nincs és **nem is lehet visszaadott értéke**. **Neve megegyezik** a kérdéses **osztály nevével**.
-Egy-egy **objektum példányt** a **new kulcsszó** segítségével hozunk létre, megadva az **konstruktor (osztály) nevét**, és **paramétereit**.
-Példányosítsuk a Kutya nevű osztályt, majd hívjuk meg az "ugat" metódusát!
-```
-     Kutya morzsi = new Kutya();
-     morzsi.ugat();
-```
+### [Konstruktorok és példányosítás](https://github.com/edutainer/progtetelek/wiki/Konstruktorok-%C3%A9s-p%C3%A9ld%C3%A1nyos%C3%ADt%C3%A1s)
+
 
 ### Láthatóság
-Egy osztály valamely elemére az osztályon kívülről csak akkor hivatkozhatuk, ha public kulcszót használunk a definíciója előtt. Pl. a fenti mintában a 
+Egy osztály valamely elemére az osztályon kívülről csak akkor hivatkozhatuk, ha public kulcszót használunk a definíciója előtt. Pl. a "Konstruktorok és példányosítás" c. szócikkben szereplő mintát használva a 
 ```
-     morzsi.ugat();
+     morzsi.inc();
 ```
 metódus hívása csak akkor lehetséges, ha az ugat metódus publikus. Pl:
 ```
