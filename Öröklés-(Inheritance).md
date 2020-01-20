@@ -24,7 +24,7 @@ A Kutya nevű osztály (a "leszármazott osztály") örökli a "Hazikedvenc" nev
 ***
 Mielőtt tanulmányoznánk az öröklést illusztráló alábbi példát, meg kell ismerkednünk a [linq-val, ill. a lambda kifejezésekkel](https://github.com/edutainer/progtetelek/wiki/Linq,-lambda-kifejez%C3%A9sek-(lambda-expressions)--%C3%A9s-expression-body)!
 #### Mintafeladat
- 1. Készítsünk egy alaposztályt, melynek van egy egészekből álló tömb adattagja! A konstruktor úgy készüljön, hogy töltse fel a tömböt véletlen számokkal! Aki hajlandó rákeresni problémákra a google keresőben, (olvasson utána, majd) készítsen el, egy az [object osztály-tól örökölt ToString metódust](https://www.webmaster442.hu/programozzunk-c-ban-4-resz/) felülíró ([override](https://github.com/edutainer/progtetelek/wiki/%C3%96r%C3%B6kl%C3%A9s-%28Inheritance%29/_edit)) függvényt is, mellyel string-gé alakítjuk a tömb tartalmát!
+ 1. Készítsünk egy alaposztályt, melynek van egy egészekből álló tömb adattagja! A konstruktor úgy készüljön, hogy töltse fel a tömböt véletlen számokkal! Aki hajlandó rákeresni problémákra a google keresőben, (olvasson utána, majd) készítsen el, egy az [object osztály-tól örökölt ToString metódust](https://www.webmaster442.hu/programozzunk-c-ban-4-resz/) felülíró ([override](https://github.com/edutainer/progtetelek/wiki/Override-%C3%A9s-egy%C3%A9b-az-%22absztrakt-oszt%C3%A1lyokhoz%22-kapcsol%C3%B3d%C3%B3fogalmak)) függvényt is, mellyel string-gé alakítjuk a tömb tartalmát!
  2. Készítsük egy leszármazott osztályt, mely örökli a fenti alaposztálytól az adattagját és metódusait, és ezen felül, tartalmaz egy olyan metódust, amely visszaadja a paraméterként kapott számmal - maradék nélkül - osztható tömbelemek összegét.
    
 #### Egy lehetséges megoldás, 
