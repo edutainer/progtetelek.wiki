@@ -51,7 +51,7 @@ Az ebben a github repóban használt sequence osztályban 3 különböző szigna
 [Az osztály kódja ide kattinva elérhető.](https://github.com/edutainer/progtetelek/blob/master/conseq/Sequence.cs)
 ***
 ### Statikus osztályok
-A statikus osztályok példányosítás nélkül is helyet kapnak a memóriában, tehát mint statikus példányok a new operátor használata nélkül is részei a programnak, elemeikre - megfelelő módon - hivatkozhatunk más programrészekből is. Ilyen értelemben, objektumként is hivatkozhatunk rájuk.
+A statikus osztályok adattagjai példányosítás nélkül is helyet kapnak a memóriában, tehát mint statikus példányok a new operátor használata nélkül is részei a programnak, elemeikre - megfelelő módon - hivatkozhatunk más programrészekből is. Ilyen értelemben, objektumként is hivatkozhatunk rájuk.
 ### Belépési pont - "Hello World!"  
 Minden C# alkalmazás belépési pontja, a "main(...)" metódus, mely egy statikus osztály metódusa. Tehát a legegyszerűbb alkalmazásnak is tartalmaznia kell legalább egy osztályt. 
 [Statikus metódus / Belépési pont - a repónk Program osztálya](https://github.com/edutainer/progtetelek/blob/master/conseq/Program.cs)
