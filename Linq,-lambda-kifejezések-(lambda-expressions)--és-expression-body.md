@@ -28,7 +28,8 @@ A továbbiakban szintén felhasználjuk a következő példában látható függ
  int osszegKepzes(int d) =>
 		(from int v in new []{ 3, 4, 5, 44, 55} where v % d == 0 select v).Sum();
 ```
-[Futtatható kód a FIDDLE-n](https://dotnetfiddle.net/GqjVlv)
+Ha például a fenti függvényt 4-es paraméterértékkel hívjuk, akkor 48-at fog visszaadni, hiszen a felhasznált sorozatból, csak a 4 és a 44 osztható 4-gyel.
+[Futtatható kódváltozat a FIDDLE-n](https://dotnetfiddle.net/GqjVlv)
 
 Ld. [Expression body definition](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/lambda-operator#expression-body-definition)
 
