@@ -9,7 +9,7 @@ Az alábbi példában, a
 ```
 r => rnd.Next()
 ```
-reguláris kifejezést fogjuk használni, mely az "_**r**_" paraméternek (vagyis a kifejezés bal oldalának) minden értékéhez, egy új véletlen számot rendel.
+lambda kifejezést fogjuk használni, mely az "_**r**_" paraméternek (vagyis a kifejezés bal oldalának) minden értékéhez, egy új véletlen számot rendel.
 
 Egy _**linq**_ példa, melyet később fel fogunk használni:
 > "[ ... _egyszerű (csak „return …;”) jobb oldal esetén nem kötelező sem a return-t, sem a kapcsos zárójeleket szerepeltetni_](https://www.tankonyvtar.hu/hu/tartalom/tamop412A/2011-0038_23_biro_kovasznai_hu/ch15.html#id519070)"
@@ -23,7 +23,7 @@ A fenti linq kifejezés visszaad egy 30 elemű - ismétlődést nem tartalmazó 
 
 **Expression body**
 
-A - továbbiakban szintén felhasznált - következő példában látjuk, hogy a függvény definíció paramétere, szintén szolgálhat a lambda kifejezés "bal oldalaként" ("bemeneti paramétereként") - az alábbi formában -, anélkül, hogy külön is szerepeltetnénk a szóban forgó bal oldalt:
+A továbbiakban szintén felhasználunk az következő példában látható függvénydefiníciót. Vegyük észre, hogy az alább olvasható függvénydefiníció paramétere (d), itt közvetlenül a lambda kifejezés "bal oldalaként" szolgál (a lambda kifejezés "bemeneti paramétereként") - az alábbi formában. Anélkül, hogy külön is szerepeltetnénk a "d paramétert", azaz a szóban forgó bal oldalt:
 ```
  int osszegKepzes(int d) =>
 		(from int v in new []{ 3, 4, 5, 44, 55} where v % d == 0 select v).Sum();
