@@ -23,7 +23,7 @@ A fenti linq kifejezés visszaad egy 30 elemű - ismétlődést nem tartalmazó 
 
 **Expression body**
 
-A továbbiakban szintén felhasználunk az következő példában látható függvénydefiníciót. Vegyük észre, hogy az alább olvasható függvénydefiníció paramétere (d), itt közvetlenül a lambda kifejezés "bal oldalaként" szolgál (a lambda kifejezés "bemeneti paramétereként") - az alábbi formában. Anélkül, hogy külön is szerepeltetnénk a "d paramétert", azaz a szóban forgó bal oldalt:
+A továbbiakban szintén felhasználjuk a következő példában látható függvénydefiníciót. Vegyük észre, hogy az alább olvasható függvénydefiníció paramétere (d), itt közvetlenül a lambda kifejezés "bal oldalaként" szolgál (a lambda kifejezés "bemeneti paramétereként" is) - az alábbi formában. Anélkül, hogy külön is szerepeltetnénk a "d paramétert", azaz a szóban forgó bal oldalt:
 ```
  int osszegKepzes(int d) =>
 		(from int v in new []{ 3, 4, 5, 44, 55} where v % d == 0 select v).Sum();
